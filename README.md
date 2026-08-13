@@ -3,7 +3,7 @@
 **Tracks an object through a video by colour.** Give it a target colour and a
 distance threshold; it binarises every frame, finds connected regions of matching
 pixels, and writes the centroid of the largest one to a timestamped CSV — one row
-per second of footage.
+per decoded frame.
 
 Java 17 · Spring Boot · JavaCV/FFmpeg · PostgreSQL · ECS Fargate via Terraform
 
